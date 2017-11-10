@@ -1,4 +1,6 @@
 Welcome to the Axelcoin wiki!
+
+
 INSTALL THE Axelcoin QT WALLET (LINUX)
 Open the Terminal either from the Unity Menu or by pressing Ctrl+Alt+T.
 
