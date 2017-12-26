@@ -6,8 +6,12 @@ git clone https://github.com/pooler/cpuminer.git
 
 # compile
 cd cpuminer
+
+
 ./autogen.sh
+
 ./configure CFLAGS="-O3"
+
 make
 
 # choose a miner pool and register there
