@@ -16,4 +16,6 @@ cd Axelcoin
 qmake Axelcoin-qt.pro
 
 make
+
+
 the Output will be a Axelcoin-qt wallet app to run
